@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OLOM — Ciencia en Armonía | Próximamente</title>
+<meta name="description" content="OLOM. Ciencia moderna. Un propósito real. Una vida mejor. Soluciones de péptidos de alta calidad, desarrolladas para ayudarte a sentirte mejor, rendir más y vivir plenamente. Próximamente.">
+<meta name="theme-color" content="#15110d">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<!-- Open Graph / social sharing -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="OLOM — Ciencia en Armonía">
+<meta property="og:description" content="Ciencia moderna. Un propósito real. Una vida mejor. Próximamente.">
+<meta property="og:image" content="og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<style>
+  :root{
+    --gold:#b7935a;
+    --char:#15110d;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    background:var(--char);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+  }
+  .hero{
+    position:relative;
+    width:100vw;
+    height:100vh;
+  }
+  .hero picture,
+  .hero img{
+    display:block;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center;
+  }
+  /* On tall/narrow (mobile) screens, cropping the design cuts off the headline
+     and "PRÓXIMAMENTE" text — show the full image letterboxed instead. */
+  @media (orientation: portrait){
+    .hero picture,
+    .hero img{
+      object-fit:contain;
+    }
+  }
+  /* Accessible, indexable text — visually hidden but readable by screen readers and search engines.
+     The approved design is delivered as the hero image itself. */
+  .sr-only{
+    position:absolute;
+    width:1px;height:1px;
+    padding:0;margin:-1px;
+    overflow:hidden;
+    clip:rect(0,0,0,0);
+    white-space:nowrap;
+    border:0;
+  }
+  footer.sr-only{ bottom:0; }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <picture>
+    <source srcset="olom-hero.webp" type="image/webp">
+    <img src="olom-hero.jpg" alt="OLOM — Ciencia en Armonía. Ciencia moderna. Un propósito real. Una vida mejor. Soluciones de péptidos de alta calidad, desarrolladas con un solo objetivo: ayudarte a sentirte mejor, rendir más y vivir plenamente. Próximamente." fetchpriority="high">
+  </picture>
+</div>
+
+<h1 class="sr-only">OLOM — Ciencia en Armonía</h1>
+<p class="sr-only">Ciencia moderna. Un propósito real. Una vida mejor. Soluciones de péptidos de alta calidad, desarrolladas con un solo objetivo: ayudarte a sentirte mejor, rendir más y vivir plenamente. Próximamente.</p>
+<footer class="sr-only">© 2024 OLOM Peptides. Todos los derechos reservados. Una marca de Baalam LLC.</footer>
+
+</body>
+</html>
